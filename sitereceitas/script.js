@@ -180,7 +180,7 @@ const receitas = [
         titulo: "Prepare a massa",
         texto: "Misture a farinha, a manteiga e o açúcar até formar uma massa. Forre uma forma.",
         imagem: "preparo2.png.jpeg"
-
+      ],
       {
         titulo: "Asse a base",
         texto: "Asse em forno preaquecido a 180 °C até ficar levemente dourada. Deixe esfriar.",
@@ -195,9 +195,7 @@ const receitas = [
         titulo: "Monte a torta",
         texto: "Coloque o creme frio sobre a massa e distribua os morangos por cima. Leve à geladeira.",
         imagem: "bolo-morango.png.jpeg"
-      
-    ]
-  },
+      }
     ]
   }
 ];
