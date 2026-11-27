@@ -150,7 +150,7 @@ const receitas = [
         titulo: "Cozinhe o molho",
         texto: "Acrescente os tomates e o sal. Cozinhe em fogo baixo até os tomates desmancharem.",
         imagem: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80"
-      }
+      },
       {
         titulo: "Finalize",
         texto: "Acrescente o manjericão e ajuste o tempero antes de servir.",
@@ -180,7 +180,7 @@ const receitas = [
         titulo: "Prepare a massa",
         texto: "Misture a farinha, a manteiga e o açúcar até formar uma massa. Forre uma forma.",
         imagem: "sitereceitas/preparo2.png.jpeg"
-      ],
+      },
       {
         titulo: "Asse a base",
         texto: "Asse em forno preaquecido a 180 °C até ficar levemente dourada. Deixe esfriar.",
@@ -190,15 +190,14 @@ const receitas = [
         titulo: "Faça o creme",
         texto: "Misture o leite, o amido e o açúcar em uma panela. Mexa em fogo baixo até engrossar.",
         imagem: "sitereceitas/preparo3.png.jpeg"
-      
+      },
       {
         titulo: "Monte a torta",
         texto: "Coloque o creme frio sobre a massa e distribua os morangos por cima. Leve à geladeira.",
         imagem: "sitereceitas/bolo-morango.png.jpeg"
       }
     ]
-  }
-];
+  };
 
 const CHAVE_FAVORITOS = "receitasFavoritas";
 const CHAVE_VISITAS = "receitasVisitas";
