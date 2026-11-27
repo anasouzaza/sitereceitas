@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8f2337">
+  <meta name="description" content="Receitas gostosas explicadas passo a passo.">
+  <title>Receitas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="topo">
+    <a class="logo" href="#inicio">Receitas</a>
+
+    <button class="menu-mobile" id="menuMobile"
+      aria-label="Abrir menu" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="navegacao" id="navegacao">
+      <a href="#inicio">Início</a>
+      <a href="#receitas">Receitas</a>
+      <a href="#mais preparadas">Mais preparadas</a>
+      <a href="#sugestoes">Sugestões</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <span class="sobretitulo">OS INGREDIENTES MAIS DOCES</span>
+        <h1>Receitas <em>gostosas</em></h1>
+        <p>
+          Encontre receitas feitas à mão com explicações fáceis de 
+          entender e recriar.
+        </p>
+        <a class="botao-principal" href="#receitas">Explorar receitas</a>
+      </div>
+
+      <div class="hero-imagem">
+        <img
+          src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=85"
+          alt="Sobremesa caseira com frutas vermelhas">
+        <div class="etiqueta-imagem">Ingredientes e Passo a passo</div>
+      </div>
+    </section>
+
+    <section class="busca-area" aria-label="Buscar receitas">
+      <form class="form-busca" id="formBusca">
+        <span aria-hidden="true">⌕</span>
+        <input
+          type="search"
+          id="campoBusca"
+          placeholder="Busque por receita ou ingrediente..."
+          aria-label="Buscar por receita ou ingrediente">
+        <button type="submit">Buscar</button>
+      </form>
+      <p id="resultadoBusca" class="resultado-busca" aria-live="polite"></p>
+    </section>
+
+    <section class="secao" id="receitas">
+      <div class="cabecalho-secao">
+        <div>
+          <span class="sobretitulo">ESCOLHA SUA PRÓXIMA MASSA DOCE</span>
+          <h2>Nossas receitas</h2>
+        </div>
+        <p>Ideias gostosas para todos os momentos.</p>
+      </div>
+
+      <div class="categorias" id="categorias">
+        <button class="categoria ativa" data-categoria="Todas">Todas</button>
+        <button class="categoria" data-categoria="Pães">Pães</button>
+        <button class="categoria" data-categoria="Massas">Massas</button>
+        <button class="categoria" data-categoria="Molhos">Molhos</button>
+        <button class="categoria" data-categoria="Tortas">Tortas</button>
+      </div>
+
+      <div class="grade-receitas" id="listaReceitas"></div>
+      <p class="sem-resultados" id="semResultados" hidden>
+        Não encontramos receitas com esse termo. Tente outra busca.
+      </p>
+    </section>
+
+    <section class="secao secao-populares" id="populares">
+      <div class="cabecalho-secao">
+        <div>
+          <span class="sobretitulo">MAIS PREPARADAS</span>
+          <h2>Receitas mais buscadas</h2>
+        </div>
+        <p>Receitas gostosas caso não saiba o que cozinhar.</p>
+      </div>
+      <div class="grade-receitas" id="listaPopulares"></div>
+    </section>
+
+    <section class="sugestoes" id="sugestoes">
+      <div class="sugestoes-texto">
+        <span class="sobretitulo">VAMOS COZINHAR?</span>
+        <h2>No que estás pensando?</h2>
+        <p>
+        Envie sua sugestão.
+        </p>
+        <span class="decoracao">♡</span>
+      </div>
+
+      <form class="form-sugestao" id="formSugestao">
+        <label for="nomeSugestao">Seu nome</label>
+        <input id="nomeSugestao" name="nome" type="text"
+          placeholder="Como podemos chamar você?" required maxlength="60">
+
+        <label for="receitaSugestao">Nome da receita</label>
+        <input id="receitaSugestao" name="receita" type="text"
+          placeholder="Ex.: torta de maçã" required maxlength="100">
+
+        <label for="detalheSugestao">Conte um pouquinho sobre ela</label>
+        <textarea id="detalheSugestao" name="detalhes"
+          placeholder="Ingredientes ou modo de preparo..."
+          rows="5" required maxlength="2000"></textarea>
+
+        <button class="botao-principal" type="submit">Enviar sugestão</button>
+        <p id="mensagemSugestao" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <a class="logo logo-rodape" href="#inicio">Receitas</a>
+    <p>Receitas díficeis, fáceis de entender.</p>
+    <p>© <span id="anoAtual"></span> Receitas</p>
+  </footer>
+
+  <dialog class="modal-receita" id="modalReceita">
+    <button class="fechar-modal" id="fecharModal"
+      aria-label="Fechar receita">×</button>
+    <div id="conteudoModal"></div>
+  </dialog>
+</body>
+</html>
