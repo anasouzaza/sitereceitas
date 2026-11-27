@@ -166,7 +166,7 @@ const receitas = [
     porcoes: 8,
     popularidade: 9,
     descricao: "Torta delicada com creme suave e morangos fresquinhos.",
-    imagem: "bolo-morango.png.jpeg",
+    imagem: "sitereceitas/bolo-morango.png.jpeg",
     ingredientes: [
       { nome: "Farinha de trigo", quantidade: 2, unidade: "xícaras" },
       { nome: "Manteiga", quantidade: 100, unidade: "g" },
@@ -179,22 +179,22 @@ const receitas = [
       {
         titulo: "Prepare a massa",
         texto: "Misture a farinha, a manteiga e o açúcar até formar uma massa. Forre uma forma.",
-        imagem: "preparo2.png.jpeg"
+        imagem: "sitereceitas/preparo2.png.jpeg"
       ],
       {
         titulo: "Asse a base",
         texto: "Asse em forno preaquecido a 180 °C até ficar levemente dourada. Deixe esfriar.",
-        imagem: "preparo1.png.jpeg"
+        imagem: "sitereceitas/preparo1.png.jpeg"
       },
       {
         titulo: "Faça o creme",
         texto: "Misture o leite, o amido e o açúcar em uma panela. Mexa em fogo baixo até engrossar.",
-        imagem: "preparo3.png.jpeg"
+        imagem: "sitereceitas/preparo3.png.jpeg"
       
       {
         titulo: "Monte a torta",
         texto: "Coloque o creme frio sobre a massa e distribua os morangos por cima. Leve à geladeira.",
-        imagem: "bolo-morango.png.jpeg"
+        imagem: "sitereceitas/bolo-morango.png.jpeg"
       }
     ]
   }
