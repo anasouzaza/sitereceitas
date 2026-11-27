@@ -197,7 +197,8 @@ const receitas = [
         imagem: "sitereceitas/bolo-morango.png.jpeg"
       }
     ]
-  };
+  }
+];
 
 const CHAVE_FAVORITOS = "receitasFavoritas";
 const CHAVE_VISITAS = "receitasVisitas";
